@@ -1,0 +1,5 @@
+*.o
+exe
+tests
+files
+.vscode
